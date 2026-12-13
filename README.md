@@ -4,6 +4,11 @@ Sistema web completo para gestão de agendamentos em barbearias, desenvolvido em
 
 ---
 
+## Demonstração Online
+* **Site de Agendamento:** http://barbearia-classica.nfy.fyi/index.php
+* **Painel Administrativo:** http://barbearia-classica.nfy.fyi/admin/login.php
+* **Login Demo:** `admin@barbearia.com` | **Senha:** `password`
+
 ## Funcionalidades
 
 ### Área do Cliente
